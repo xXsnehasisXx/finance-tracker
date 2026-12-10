@@ -55,7 +55,7 @@ flowchart LR
 
 ### 2.6 AI Assistant
 
-The `Assistant` page (`pages/Assistant.jsx`) is only a launch page: two links to separate Streamlit apps (`VITE_FAQ_URL` default `http://localhost:8501`, `VITE_ASSISTANT_URL` default `http://localhost:8502`). They are **not** embedded and the user signs in again inside Streamlit (the SPA's token is not shared).
+The `Assistant` page (`pages/Assistant.jsx`) is only a launch page: two links to separate Streamlit apps (`VITE_FAQ_URL` default `/rag/`, `VITE_ASSISTANT_URL` default `/mcp/`, relative paths served by the reverse proxy). They are **not** embedded and the user signs in again inside Streamlit (the SPA's token is not shared).
 
 ## 3. AI flows at a glance
 
