@@ -47,7 +47,7 @@ flowchart LR
 | Process management | none (no supervisor, no auto-restart) |
 | Database | SQLite file, relative default path, no migrations, no backups |
 | Scaling | single process / single writer; Streamlit apps hold per-session state in memory |
-| Streamlit exposure | apps listen on Streamlit defaults; the SPA links to `http://localhost:8501/8502` unless `VITE_FAQ_URL` / `VITE_ASSISTANT_URL` are set at build time |
+| Streamlit exposure | apps listen on Streamlit defaults; the SPA links to the relative proxied paths `/rag/` and `/mcp/` by default (override with `VITE_FAQ_URL` / `VITE_ASSISTANT_URL` at build time) |
 | Secrets | `.env` file; see [Security_and_Configuration](Security_and_Configuration.md) (including a repository-state warning) |
 | Rate limiting, WAF, monitoring | not implemented |
 | `uvicorn` `127.0.0.1` | must be changed (or proxied) for remote access |

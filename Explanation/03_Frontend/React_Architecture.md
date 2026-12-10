@@ -23,7 +23,7 @@ Why a proxy: the SPA calls the relative base `/api/v1`; in dev Vite forwards to 
 
 `index.html` contains `<div id="root">` and `<script type="module" src="/src/main.jsx">`.
 
-Environment (Vite `import.meta.env`, build-time): `VITE_API_BASE_URL` (default `/api/v1`), `VITE_FAQ_URL` (default `http://localhost:8501`), `VITE_ASSISTANT_URL` (default `http://localhost:8502`); proxy target `VITE_BACKEND_URL` is read by Node in `vite.config.js`.
+Environment (Vite `import.meta.env`, build-time): `VITE_API_BASE_URL` (default `/api/v1`), `VITE_FAQ_URL` (default `/rag/`), `VITE_ASSISTANT_URL` (default `/mcp/`); proxy target `VITE_BACKEND_URL` is read by Node in `vite.config.js`.
 
 ## 2. Application bootstrap
 

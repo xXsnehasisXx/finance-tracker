@@ -9,6 +9,7 @@ import SmartToyRounded from '@mui/icons-material/SmartToyRounded'
 import Alert from '@mui/material/Alert'
 import { PageHeader, SectionCard } from '../components/ui.jsx'
 
+// Relative paths served by the reverse proxy, so they work from any host (IP or domain). Optional build-time override.
 const FAQ_URL = import.meta.env.VITE_FAQ_URL || 'http://localhost:8501'
 const ASSISTANT_URL = import.meta.env.VITE_ASSISTANT_URL || 'http://localhost:8502'
 

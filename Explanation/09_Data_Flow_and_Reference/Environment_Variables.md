@@ -49,8 +49,8 @@ Part of the [Finance Tracker documentation library](../Finance%20Tracker.md). Co
 | Variable | Default | Used in | Meaning |
 |---|---|---|---|
 | `VITE_API_BASE_URL` | `/api/v1` | `services/api.js` | API base path/URL |
-| `VITE_FAQ_URL` | `http://localhost:8501` | `pages/Assistant.jsx` | link to the RAG/agent Streamlit app |
-| `VITE_ASSISTANT_URL` | `http://localhost:8502` | `pages/Assistant.jsx` | link to the MCP chat/report app |
+| `VITE_FAQ_URL` | `/rag/` | `pages/Assistant.jsx` | link to the RAG/agent Streamlit app (relative, served by the reverse proxy) |
+| `VITE_ASSISTANT_URL` | `/mcp/` | `pages/Assistant.jsx` | link to the MCP chat/report app (relative, served by the reverse proxy) |
 | `VITE_BACKEND_URL` | `http://127.0.0.1:8000` | `vite.config.js` (Node, dev proxy target) | dev proxy target |
 
 `VITE_*` values are embedded in the built bundle — never put secrets in them.
